@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Registry",
+  "description": "Online application and registration portal with formatted confirmation records and downloadable HTML, CSS, JavaScript, jQuery, and PHP source files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
